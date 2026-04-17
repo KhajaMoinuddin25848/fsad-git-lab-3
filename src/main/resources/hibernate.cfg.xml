@@ -17,7 +17,7 @@
 
   <property name="hibernate.connection.username">root</property>
 
-  <property name="hibernate.connection.password">pass7435</property>
+  <property name="hibernate.connection.password">Moin@786</property>
 
   <!-- SQL dialect -->
   <property name="hibernate.dialect">
